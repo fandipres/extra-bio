@@ -1,1 +1,1 @@
-Extra: Expense Tracker. Financial Tracking, Without the Hassle.
+Track spending, monitor investments, achieve financial freedom.
