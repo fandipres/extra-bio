@@ -33,8 +33,8 @@ document.addEventListener('DOMContentLoaded', () => {
         shareBtn.addEventListener('click', async () => {
             try {
                 await navigator.share({
-                    title: 'Extra - Asisten Keuangan Pribadi',
-                    text: 'Kelola arus kas dan investasi lebih mudah dengan Extra. Segera hadir!',
+                    title: 'Extra - Expense Tracker',
+                    text: 'Catat pengeluaran, pantau investasi, raih kebebasan finansial.',
                     url: window.location.href
                 });
             } catch (err) {
