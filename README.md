@@ -1,1 +1,1 @@
-Track spending, monitor investments, achieve financial freedom.
+This repo contains the source code for the landing page of Extra, a personal finance app that helps you log daily expenses, track the growth of your investment portfolio, and build a personal financial plan toward long-term financial freedom. This landing page serves as the app's introduction page ahead of its Play Store release.
