@@ -1,7 +1,7 @@
 html {
     scroll-behavior: smooth;
     scrollbar-width: thin;
-    scrollbar-color: #2563EB transparent;
+    scrollbar-color: #448AFF transparent;
 }
 
 ::-webkit-scrollbar {
@@ -21,11 +21,11 @@ html {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background-color: #2563EB;
+    background-color: #448AFF;
 }
 
 html.dark {
-    scrollbar-color: #2563EB #09090B;
+    scrollbar-color: #448AFF #09090B;
 }
 
 html.dark ::-webkit-scrollbar-thumb {
@@ -33,7 +33,7 @@ html.dark ::-webkit-scrollbar-thumb {
 }
 
 html.dark ::-webkit-scrollbar-thumb:hover {
-    background-color: #2563EB;
+    background-color: #448AFF;
 }
 
 .fade-in {

@@ -6,7 +6,7 @@
     <meta name="description" content="Penyangkalan (Disclaimer) hukum untuk penggunaan aplikasi Extra oleh Presly Studio.">
     <meta name="author" content="Presly Studio">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#2563EB">
+    <meta name="theme-color" content="#448AFF">
     <title>Penyangkalan - Extra</title>
     <link rel="canonical" href="https://extra.fandipres.my.id/disclaimer/">
 
@@ -23,8 +23,9 @@
     <meta name="twitter:description" content="Penyangkalan (Disclaimer) hukum untuk penggunaan aplikasi Extra oleh Presly Studio.">
     <meta name="twitter:image" content="https://extra.fandipres.my.id/assets/favicon.png">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
-    <link rel="apple-touch-icon" href="../assets/favicon.png">
+    <link rel="icon" href="../assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -33,7 +34,9 @@
             theme: {
                 extend: {
                     colors: {
-                        'app-blue': '#2563EB',
+                        'app-blue': '#448AFF',
+                        'app-blue-dark': '#2A6FE5', // lebih gelap: teks kecil di latar terang (kontras >= 4,5:1)
+                        blue: { 50: '#F0F6FF', 100: '#DEEBFF', 200: '#C0D9FF', 300: '#93BDFF', 400: '#6AA4FF', 500: '#448AFF', 600: '#2A6FE5', 700: '#1F58C4', 800: '#1D4599', 900: '#1B3875' },
                         'app-black': '#09090B', 
                         'app-bg-light': '#FAFAFA', 
                         'app-bg-dark': '#09090B',
@@ -57,7 +60,7 @@
     <nav class="sticky top-0 z-50 bg-white/80 dark:bg-app-bg-dark/80 backdrop-blur-md border-b border-slate-200/50 dark:border-slate-800/50">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <a href="../" class="flex items-center hover:opacity-80 transition">
-                <img src="../assets/logo.png" alt="Extra" class="h-9 w-auto">
+                <img src="../assets/logo-light.svg" alt="Extra" width="158" height="36" class="h-9 w-auto dark:hidden"><img src="../assets/logo-dark.svg" alt="" aria-hidden="true" width="158" height="36" class="hidden h-9 w-auto dark:block">
             </a>
             
             <div class="flex items-center space-x-4">
@@ -73,7 +76,7 @@
 
     <header class="pt-16 pb-10 bg-white dark:bg-[#050505] border-b border-slate-200 dark:border-slate-800/50">
         <div class="container mx-auto px-6 max-w-4xl">
-            <span class="text-app-blue dark:text-blue-500 font-semibold tracking-wider text-sm uppercase mb-2 block">Pembaruan Terakhir: Maret 2026</span>
+            <span class="text-app-blue-dark dark:text-blue-500 font-semibold tracking-wider text-sm uppercase mb-2 block">Pembaruan Terakhir: Maret 2026</span>
             <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">Penyangkalan</h1>
             <p class="text-lg text-slate-600 dark:text-slate-400">Pernyataan batasan tanggung jawab hukum terkait penggunaan Extra.</p>
         </div>
@@ -113,7 +116,7 @@
                     <section>
                         <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Hubungi Kami</h2>
                         <p>Jika Anda memiliki pertanyaan lebih lanjut mengenai kebijakan penyangkalan ini, silakan hubungi:</p>
-                        <p class="mt-2 font-medium">Email: <a href="mailto:presly.studio@gmail.com" class="text-app-blue hover:underline">presly.studio@gmail.com</a></p>
+                        <p class="mt-2 font-medium">Email: <a href="mailto:presly.studio@gmail.com" class="text-app-blue-dark dark:text-app-blue hover:underline">presly.studio@gmail.com</a></p>
                     </section>
 
                 </div>
@@ -125,14 +128,14 @@
         <div class="container mx-auto px-6">
             <div class="flex flex-col-reverse md:flex-row justify-between items-center gap-5">
                 <div class="flex flex-col sm:flex-row items-center gap-3">
-                    <img src="../assets/logo.png" alt="Extra" class="h-7 w-auto">
+                    <img src="../assets/logo-light.svg" alt="Extra" width="123" height="28" class="h-7 w-auto dark:hidden"><img src="../assets/logo-dark.svg" alt="" aria-hidden="true" width="123" height="28" class="hidden h-7 w-auto dark:block">
                     <span class="text-sm opacity-60 text-center">© 2026 <a href="https://www.fandipres.my.id" target="_blank" rel="noopener noreferrer" class="hover:text-app-blue transition">Presly Studio</a>. All rights reserved.</span>
                 </div>
 
                 <div class="flex flex-wrap justify-center gap-6 text-sm font-medium">
                     <a href="../privacy-policy/" class="hover:text-app-blue transition">Kebijakan Privasi</a>
                     <a href="../terms-conditions/" class="hover:text-app-blue transition">Syarat & Ketentuan</a>
-                    <a href="../disclaimer/" class="hover:text-app-blue text-app-blue dark:text-blue-400 transition">Penyangkalan</a>
+                    <a href="../disclaimer/" class="hover:text-app-blue text-app-blue-dark dark:text-blue-400 transition">Penyangkalan</a>
                 </div>
             </div>
         </div>
